@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "avengers_doomsday",
+  "version": "1.0.0",
+  "name": "Avengers: Doomsday",
+  "description": "Itens, receitas, loot tables e relíquias dos Vingadores e Doutor Destino.",
+  "authors": ["cariocagg"],
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.avengersdoomsday.AvengersDoomsdayMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
